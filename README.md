@@ -1,12 +1,12 @@
 # Summer 2027 Data Science Internships - New York City
 
-Live, verified list of **49 open internship postings** for a data science master's student in the NYC area. Refreshed 2026-12-08.
+Live, verified list of **40 open internship postings** for a data science master's student in the NYC area. Refreshed 2026-12-15.
 
 Every posting was pulled from the employer's own applicant-tracking system (Greenhouse, Lever, Ashby, Workday) and confirmed open. Degree level in the tables was checked against the actual job description text, not guessed from the title.
 
 **Level key:** `MS` = program built for master's students &nbsp;|&nbsp; `MSok` = master's explicitly eligible &nbsp;|&nbsp; `?` = posting doesn't state a degree level &nbsp;|&nbsp; `PhD` = PhD-only &nbsp;|&nbsp; `UG` = undergrad-focused
 
-**Snapshot:** 4 master's-targeted &nbsp;|&nbsp; 15 master's-eligible &nbsp;|&nbsp; 18 unstated &nbsp;|&nbsp; 11 PhD/undergrad &nbsp;|&nbsp; 1 outside NYC
+**Snapshot:** 4 master's-targeted &nbsp;|&nbsp; 15 master's-eligible &nbsp;|&nbsp; 11 unstated &nbsp;|&nbsp; 9 PhD/undergrad &nbsp;|&nbsp; 1 outside NYC
 
 ---
 
@@ -60,21 +60,14 @@ Read the posting before investing time; several are MS/PhD in practice.
 
 | Company | Role | Level | Where |
 |---|---|---|---|
-| capitalone | [Investment Banking Summer Internship Analyst - Capital Markets, Derivatives - Summer 2028](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Investment-Banking-Summer-Internship-Analyst---Capital-Markets--Derivatives---Summer-2028_R1006748-1) <sub>today</sub> | ? | NYC |
-| capitalone | [Investment Banking Summer Internship Analyst - Capital Markets, Financing - Summer 2028](https://capitalone.wd12.myworkdayjobs.com/en-US/Capital_One/job/New-York-NY/Investment-Banking-Summer-Internship-Analyst---Capital-Markets--Financing---Summer-2028_R1006805-1) <sub>today</sub> | ? | NYC |
 | duolingo | [AI Research Intern (PhD)](https://careers.duolingo.com/jobs/8928712002?gh_jid=8928712002) | ? | NYC / Pittsburgh |
-| figma | [Data Engineer Intern (2027)](https://boards.greenhouse.io/figma/jobs/6178851004?gh_jid=6178851004) | ? | NYC / SF |
-| jumptrading | [Campus AI Research Engineer - Deep Learning (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8052338) | ? | NYC / Chicago |
-| jumptrading | [Campus AI Research Engineer - Research Automation (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8052351) | ? | NYC / Chicago |
-| jumptrading | [Campus AI Research Engineer (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8052281) | ? | NYC / Chicago |
 | modal | [ML Research Intern](https://jobs.ashbyhq.com/modal/38888294-6bc7-4dab-b072-6d0f0c2ed79a) | ? | NYC / SF |
-| mongodb | [2027 - AI and People Transformation Intern, NYC](https://www.mongodb.com/careers/job/?gh_jid=8346138) | ? | NYC |
+| mongodb | [2027 - AI and People Transformation Intern, NYC](https://www.mongodb.com/careers/job/?gh_jid=8462940) | ? | NYC |
 | pinterest | [UX Quantitative Research Intern (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8140217) | ? | NYC / SF / Seattle |
 | point72 | [Machine Learning Researcher - Intern](https://boards.greenhouse.io/point72/jobs/7302611002?gh_jid=7302611002) | ? | NYC |
 | point72 | [Quantitative Developer Intern](https://boards.greenhouse.io/point72/jobs/7609197002?gh_jid=7609197002) | ? | NYC |
 | point72 | [Quantitative Software Developer Intern](https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002) | ? | NYC |
 | robinhood | [Financial Analyst Intern (Summer 2027)](https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220) | ? | NYC |
-| schonfeld | [2027 Data Science Intern](https://job-boards.greenhouse.io/schonfeld/jobs/8171692) | ? | NYC |
 | stripe | [Master's Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8333074) | ? | NYC / SF / Seattle |
 | stripe | [PhD Machine Learning Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8328662) | ? | NYC / SF / Seattle |
 | virtu | [Internship - Trading Operations Analyst](https://job-boards.greenhouse.io/virtu/jobs/5827302002) | ? | NYC |
@@ -87,8 +80,6 @@ Read the posting before investing time; several are MS/PhD in practice.
 | duolingo | [Data Scientist, Intern (PhD)](https://careers.duolingo.com/jobs/8888848002?gh_jid=8888848002) | PhD | NYC / Pittsburgh |
 | figma | [PhD Intern, AI Applied Scientist (2027)](https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004) | PhD | NYC / SF |
 | figma | [PhD Intern, Data Science (2027)](https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004) | PhD | NYC / SF |
-| flowtraders | [Quantitative Trading Intern Summer 2027](https://job-boards.greenhouse.io/flowtraders/jobs/8047166) | UG | NYC |
-| jumptrading | [Campus Quantitative Researcher, PhD (Intern)](https://www.jumptrading.com/hr/job?gh_jid=8049938) | PhD | NYC / Chicago |
 | pdtpartners | [Summer 2027 Quantitative Research Intern - PhD/Postdoctoral](https://job-boards.greenhouse.io/pdtpartners/jobs/8263031) | PhD | NYC |
 | pinterest | [PhD Data Science Internship 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8140169) | PhD | NYC / SF / Palo Alto / Seattle |
 | pinterest | [PhD Machine Learning Internship 2027 (USA)](https://www.pinterestcareers.com/jobs/?gh_jid=8140140) | PhD | NYC / SF / Palo Alto / Seattle |
